@@ -10,12 +10,12 @@
 <meta property="og:description" content="Captain, All-Star Prep Team A, KSAFA U13 champion and tournament MVP.">
 <meta property="og:image" content="images/james-1.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 /* VOICE: proud matchday programme for a young captain — confident, factual, no hype.
    IDEA: a printed player card / programme centre spread.
    PICTURE: the action photo, full bleed, with a giant number-style name over a green band.
-   COLOUR and TYPE: kit green #0d6b3a dominant, near-black support, gold #f5c518 accent; Barlow Condensed + Barlow.
+   COLOUR and TYPE: kit green #0d6b3a dominant, near-black support, gold #f5c518 accent; Source Serif 4 + Source Sans 3 (formal).
    LAYOUT: hero spread, fact strip, honours timeline by season, multi-sport, video, outlook. */
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#0c0f0d);--ink:light-dark(#111614,#eef2ef);--mute:light-dark(#4d5a53,#a7b3ac);
@@ -24,9 +24,9 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Barlow Condensed",Impact,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
-h2{font-size:clamp(32px,4.4vw,48px);font-weight:800}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3","Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,"Times New Roman",serif;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,44px);font-weight:700}
 h3{font-size:24px;font-weight:600}
 a{color:inherit}
 img{display:block;max-width:100%}
@@ -36,7 +36,7 @@ img{display:block;max-width:100%}
 /* nav */
 nav{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff}
 nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
-nav b{font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;font-size:22px;letter-spacing:.5px;margin-right:auto}
+nav b{font-family:"Source Serif 4",Georgia,"Times New Roman",serif;font-size:22px;letter-spacing:.5px;margin-right:auto}
 nav b span{color:var(--gold)}
 nav a{text-decoration:none;font-weight:500;font-size:15px;padding:10px 0;opacity:.85}
 nav a:hover,nav a:focus-visible{opacity:1;color:var(--gold)}
@@ -51,7 +51,7 @@ nav a:hover,nav a:focus-visible{opacity:1;color:var(--gold)}
 .tag{display:inline-flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
 .tag span{background:var(--gold);color:#111;font-weight:600;font-size:14px;padding:4px 10px;border-radius:3px}
 .tag span.o{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5)}
-.hero h1{font-size:clamp(64px,13vw,168px);font-weight:800;line-height:.88;letter-spacing:-1px}
+.hero h1{font-size:clamp(56px,11vw,144px);font-weight:700;line-height:.95;letter-spacing:-.5px}
 .hero h1 em{font-style:normal;color:var(--gold);display:block}
 .hero p.lead{max-width:34em;font-size:clamp(17px,1.6vw,20px);margin:22px 0 0;color:#e3ebe6}
 @media(max-width:600px){.hero .photo{position:relative;height:56vw}.hero .photo::after{background:linear-gradient(0deg,rgba(6,14,10,1),rgba(6,14,10,0) 50%)}.hero .inner{min-height:0;padding-top:8px}}
@@ -62,7 +62,7 @@ nav a:hover,nav a:focus-visible{opacity:1;color:var(--gold)}
 .fact{padding:22px max(2vw,16px);border-right:1px solid rgba(255,255,255,.18)}
 .fact:last-child{border-right:0}
 .fact small{display:block;font-size:13px;opacity:.8}
-.fact strong{font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;font-size:24px;font-weight:600;line-height:1.15}
+.fact strong{font-family:"Source Serif 4",Georgia,"Times New Roman",serif;font-size:24px;font-weight:600;line-height:1.15}
 
 /* overview */
 .two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,64px);align-items:center}
@@ -85,7 +85,7 @@ nav a:hover,nav a:focus-visible{opacity:1;color:var(--gold)}
 .tl{list-style:none;margin:0;padding:0}
 .tl li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
 .tl li:first-child{border-top:0}
-.tl .yr{font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;font-weight:800;font-size:22px;color:var(--green);line-height:1.1}
+.tl .yr{font-family:"Source Serif 4",Georgia,"Times New Roman",serif;font-weight:800;font-size:22px;color:var(--green);line-height:1.1}
 :root[data-theme=dark] .tl .yr{color:var(--gold)}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .tl .yr{color:var(--gold)}}
 .trophy{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--gold);margin-right:8px;vertical-align:1px}
@@ -100,7 +100,7 @@ nav a:hover,nav a:focus-visible{opacity:1;color:var(--gold)}
 /* multi-sport */
 .sport{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,.8fr);gap:24px;margin-top:32px;align-items:start}
 @media(max-width:960px){.sport{grid-template-columns:minmax(0,1fr)}}
-.big{font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;font-weight:800;font-size:clamp(56px,7vw,84px);line-height:1;color:var(--green);white-space:nowrap}
+.big{font-family:"Source Serif 4",Georgia,"Times New Roman",serif;font-weight:800;font-size:clamp(56px,7vw,84px);line-height:1;color:var(--green);white-space:nowrap}
 :root[data-theme=dark] .big{color:var(--gold)}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .big{color:var(--gold)}}
 .portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:8px}
@@ -114,7 +114,7 @@ nav a:hover,nav a:focus-visible{opacity:1;color:var(--gold)}
 .play{flex:none;width:56px;height:56px;border-radius:50%;background:var(--gold);display:grid;place-items:center}
 .play svg{width:22px;height:22px;margin-left:4px}
 .vid small{display:block;color:#a9bbb1;font-size:14px}
-.vid strong{font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;font-size:24px;font-weight:600}
+.vid strong{font-family:"Source Serif 4",Georgia,"Times New Roman",serif;font-size:24px;font-weight:600}
 
 .ytgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,.45fr);gap:20px;margin-top:28px;align-items:start}
 @media(max-width:900px){.ytgrid{grid-template-columns:minmax(0,1fr)}.yt[style*="9/16"]{max-width:320px}}
