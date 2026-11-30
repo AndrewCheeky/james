@@ -64,6 +64,14 @@ nav a:hover,nav a:focus-visible{opacity:1;color:var(--gold)}
 .fact small{display:block;font-size:13px;opacity:.8}
 .fact strong{font-family:"Source Serif 4",Georgia,"Times New Roman",serif;font-size:24px;font-weight:600;line-height:1.15}
 
+.stats{background:var(--deep);color:#fff}
+.stats .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));align-items:center;gap:24px;padding:28px max(5vw,16px)}
+.stats .lbl small{display:block;color:#a9bbb1;font-size:14px}
+.stats .lbl strong{font-family:"Source Serif 4",Georgia,serif;font-size:24px}
+.stat{text-align:center;border-left:1px solid #24352c}
+.stat b{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:clamp(48px,6vw,72px);line-height:1;color:var(--gold)}
+.stat span{font-size:15px;color:#d5e0da}
+@media(max-width:600px){.stats .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.stats .lbl{grid-column:1/-1}.stat:first-of-type{border-left:0}}
 /* overview */
 .two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,64px);align-items:center}
 @media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
@@ -161,6 +169,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div class="fact"><small>Club</small><strong>Ballaz / Liguanea FC</strong></div>
     <div class="fact"><small>Former school</small><strong>Mona Preparatory School</strong><small style="margin-top:2px">No. 7, captain</small></div>
     <div class="fact"><small>Sports</small><strong>Football · Track &amp; field · Swimming</strong></div>
+  </div>
+</section>
+
+
+<section class="stats" aria-label="Current season statistics">
+  <div class="wrap">
+    <div class="lbl"><small>Current season · updated 30 November 2026</small><strong>Campion College U14</strong></div>
+    <div class="stat"><b>4</b><span>Goals</span></div>
+    <div class="stat"><b>3</b><span>Assists</span></div>
   </div>
 </section>
 
